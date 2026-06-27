@@ -1,0 +1,9 @@
+{
+  "MySql": {
+    "Host": "localhost",
+    "Port": 3307,
+    "Database": "sistema_estagio",
+    "User": "root",
+    "Password": "root"
+  }
+}
